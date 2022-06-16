@@ -1,5 +1,5 @@
 Welcome to the opencart-payhalal-extension wiki!
-## Installation
+## Installation Guide
 
 Clone this repository:
 
