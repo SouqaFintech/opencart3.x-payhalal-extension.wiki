@@ -16,7 +16,7 @@ Then place the downloaded folder into these 2 locations:
  <OpenCart_DIR>/catalog/*
 ```
 
-After that, login to your OpenCart administration, click on *"extensive menu"*  and then click on *"Payments submenu"*.
+After that, login to your OpenCart administration, click on *"extension menu"*  and then click on *"Payments submenu"*.
 
 You will see a list of payment method's available on Opencart. Click on the *"Install"* link for Payhalal to install this extension into your store.
 
